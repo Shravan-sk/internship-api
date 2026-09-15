@@ -49,7 +49,7 @@ task-1-api/
 
 ## Clone Repository
 
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone 
 
 ## Navigate to Project Folder
 
